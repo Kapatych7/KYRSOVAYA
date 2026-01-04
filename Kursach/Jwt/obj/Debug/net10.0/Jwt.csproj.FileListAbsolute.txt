@@ -1,0 +1,11 @@
+C:\Users\gruw0\source\repos\Kursach\Jwt\bin\Debug\net10.0\Jwt.deps.json
+C:\Users\gruw0\source\repos\Kursach\Jwt\bin\Debug\net10.0\Jwt.dll
+C:\Users\gruw0\source\repos\Kursach\Jwt\bin\Debug\net10.0\Jwt.pdb
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\Jwt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\Jwt.AssemblyInfoInputs.cache
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\Jwt.AssemblyInfo.cs
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\Jwt.csproj.CoreCompileInputs.cache
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\Jwt.dll
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\refint\Jwt.dll
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\Jwt.pdb
+C:\Users\gruw0\source\repos\Kursach\Jwt\obj\Debug\net10.0\ref\Jwt.dll

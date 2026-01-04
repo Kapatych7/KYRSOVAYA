@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="Contracts/Contracts.csproj" Id="7a61ea8a-444a-4f15-81ac-7e392d468b2d" />
+  <Project Path="Jwt/Jwt.csproj" />
+  <Project Path="Service2/EventService.csproj" Id="17314125-dd28-4918-9cd7-178f215d7895" />
+  <Project Path="Service3/TicketService.csproj" Id="a84cf27d-66b7-4033-9c77-0f19e5915342" />
+</Solution>

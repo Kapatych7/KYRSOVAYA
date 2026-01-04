@@ -1,0 +1,809 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gruw0\\source\\repos\\Kursach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\service\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\service\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\contracts\\events\\eventevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|solutionrelative:contracts\\events\\eventevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\contracts\\events\\tickettypecreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|solutionrelative:contracts\\events\\tickettypecreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\eventservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\eventservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\authservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\models\\tickettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\models\\tickettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\services\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\models\\ticketsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\models\\ticketsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\models\\httpclientserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\models\\httpclientserviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\controllers\\tickettypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\controllers\\tickettypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDB8672F-33EB-3519-2A81-9FB94FB3C2A7}|Jwt\\Jwt.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\jwt\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDB8672F-33EB-3519-2A81-9FB94FB3C2A7}|Jwt\\Jwt.csproj|solutionrelative:jwt\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\models\\eventdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\models\\eventdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\consumers\\ticketeventsconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\consumers\\ticketeventsconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\consumers\\eventupdatesconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\consumers\\eventupdatesconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\consumers\\eventticketinfoupdatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\consumers\\eventticketinfoupdatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\contracts\\events\\userevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|solutionrelative:contracts\\events\\userevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A61EA8A-444A-4F15-81AC-7E392D468B2D}|Contracts\\Contracts.csproj|solutionrelative:contracts\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\service\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\service\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\models\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\models\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\consumers\\userregisteredconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\consumers\\userregisteredconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\migrations\\20251227153820_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\migrations\\20251227153820_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17314125-DD28-4918-9CD7-178F215D7895}|Service2\\EventService.csproj|solutionrelative:service2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\ticketservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\ticketservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\authservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\authservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\migrations\\20251227090953_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\migrations\\20251227090953_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\service3\\migrations\\20251228134126_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A84CF27D-66B7-4033-9C77-0F19E5915342}|Service3\\TicketService.csproj|solutionrelative:service3\\migrations\\20251228134126_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|c:\\users\\gruw0\\source\\repos\\kursach\\authservice\\migrations\\20251228133908_ca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\migrations\\20251228133908_ca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 583,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\AuthService.csproj",
+              "RelativeDocumentMoniker": "AuthService\\AuthService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\AuthService.csproj",
+              "RelativeToolTip": "AuthService\\AuthService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T00:28:28.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EventService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\EventService.csproj",
+              "RelativeDocumentMoniker": "Service2\\EventService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\EventService.csproj",
+              "RelativeToolTip": "Service2\\EventService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-27T09:19:24.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Program.cs",
+              "RelativeDocumentMoniker": "Service2\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Program.cs",
+              "RelativeToolTip": "Service2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:26:01.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketTypeCreatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Events\\TicketTypeCreatedEvent.cs",
+              "RelativeDocumentMoniker": "Contracts\\Events\\TicketTypeCreatedEvent.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Events\\TicketTypeCreatedEvent.cs",
+              "RelativeToolTip": "Contracts\\Events\\TicketTypeCreatedEvent.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T14:12:46.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventEvents.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Events\\EventEvents.cs",
+              "RelativeDocumentMoniker": "Contracts\\Events\\EventEvents.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Events\\EventEvents.cs",
+              "RelativeToolTip": "Contracts\\Events\\EventEvents.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAuwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T14:13:09.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "AuthService\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Program.cs",
+              "RelativeToolTip": "AuthService\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:56:45.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Service\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "AuthService\\Service\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Service\\JwtTokenService.cs",
+              "RelativeToolTip": "AuthService\\Service\\JwtTokenService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T01:04:04.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthService\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthService\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:53:10.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Service2\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Service2\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAuwAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:44:19.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "AuthService\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Models\\LoginModel.cs",
+              "RelativeToolTip": "AuthService\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:56:12.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HttpClientServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\HttpClientServiceExtensions.cs",
+              "RelativeDocumentMoniker": "Service3\\Models\\HttpClientServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\HttpClientServiceExtensions.cs",
+              "RelativeToolTip": "Service3\\Models\\HttpClientServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:45:39.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Program.cs",
+              "RelativeDocumentMoniker": "Service3\\Program.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Program.cs",
+              "RelativeToolTip": "Service3\\Program.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAuwHAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T00:44:04.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "Service3\\Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Services\\TicketService.cs",
+              "RelativeToolTip": "Service3\\Services\\TicketService.cs",
+              "ViewState": "AgIAAFQBAAAAAAAAAAAuwHoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:36:54.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITicketService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Services\\ITicketService.cs",
+              "RelativeDocumentMoniker": "Service3\\Services\\ITicketService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Services\\ITicketService.cs",
+              "RelativeToolTip": "Service3\\Services\\ITicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:36:25.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TicketType.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\TicketType.cs",
+              "RelativeDocumentMoniker": "Service3\\Models\\TicketType.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\TicketType.cs",
+              "RelativeToolTip": "Service3\\Models\\TicketType.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:29:49.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TicketsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\TicketsDbContext.cs",
+              "RelativeDocumentMoniker": "Service3\\Models\\TicketsDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\TicketsDbContext.cs",
+              "RelativeToolTip": "Service3\\Models\\TicketsDbContext.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:28:46.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Service3\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\Ticket.cs",
+              "RelativeToolTip": "Service3\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:35:36.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Service3\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Service3\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:35:15.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Service3\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Models\\Order.cs",
+              "RelativeToolTip": "Service3\\Models\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:34:52.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Service3\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Service3\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:52:40.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TicketTypesController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\TicketTypesController.cs",
+              "RelativeDocumentMoniker": "Service3\\Controllers\\TicketTypesController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\TicketTypesController.cs",
+              "RelativeToolTip": "Service3\\Controllers\\TicketTypesController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAuwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:47:11.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Service3\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Service3\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:48:28.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Service3\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Service3\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:47:47.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Jwt\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "Jwt\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Jwt\\JwtOptions.cs",
+              "RelativeToolTip": "Jwt\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T01:02:13.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Services\\IEventService.cs",
+              "RelativeDocumentMoniker": "Service2\\Services\\IEventService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Services\\IEventService.cs",
+              "RelativeToolTip": "Service2\\Services\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:40:55.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "Service2\\Services\\EventService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Services\\EventService.cs",
+              "RelativeToolTip": "Service2\\Services\\EventService.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAuwAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:41:37.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EventDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Models\\EventDbContext.cs",
+              "RelativeDocumentMoniker": "Service2\\Models\\EventDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Models\\EventDbContext.cs",
+              "RelativeToolTip": "Service2\\Models\\EventDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:39:21.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Service2\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Models\\Event.cs",
+              "RelativeToolTip": "Service2\\Models\\Event.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAuwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T14:37:48.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TicketEventsConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Consumers\\TicketEventsConsumer.cs",
+              "RelativeDocumentMoniker": "Service2\\Consumers\\TicketEventsConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Consumers\\TicketEventsConsumer.cs",
+              "RelativeToolTip": "Service2\\Consumers\\TicketEventsConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T15:15:45.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EventUpdatesConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Consumers\\EventUpdatesConsumer.cs",
+              "RelativeDocumentMoniker": "Service2\\Consumers\\EventUpdatesConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Consumers\\EventUpdatesConsumer.cs",
+              "RelativeToolTip": "Service2\\Consumers\\EventUpdatesConsumer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T15:21:44.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EventTicketInfoUpdatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Consumers\\EventTicketInfoUpdatedConsumer.cs",
+              "RelativeDocumentMoniker": "Service2\\Consumers\\EventTicketInfoUpdatedConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Consumers\\EventTicketInfoUpdatedConsumer.cs",
+              "RelativeToolTip": "Service2\\Consumers\\EventTicketInfoUpdatedConsumer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAuwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T14:29:00.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserEvents.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Events\\UserEvents.cs",
+              "RelativeDocumentMoniker": "Contracts\\Events\\UserEvents.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Events\\UserEvents.cs",
+              "RelativeToolTip": "Contracts\\Events\\UserEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T14:13:34.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Class1.cs",
+              "RelativeDocumentMoniker": "Contracts\\Class1.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Contracts\\Class1.cs",
+              "RelativeToolTip": "Contracts\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T14:12:09.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthService\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\appsettings.json",
+              "RelativeToolTip": "AuthService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T00:37:12.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Service\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "AuthService\\Service\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Service\\IJwtTokenService.cs",
+              "RelativeToolTip": "AuthService\\Service\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T01:04:03.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Models\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "AuthService\\Models\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Models\\AuthResponse.cs",
+              "RelativeToolTip": "AuthService\\Models\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:56:22.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AuthService\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "AuthService\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:56:34.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UserRegisteredConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Consumers\\UserRegisteredConsumer.cs",
+              "RelativeDocumentMoniker": "AuthService\\Consumers\\UserRegisteredConsumer.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Consumers\\UserRegisteredConsumer.cs",
+              "RelativeToolTip": "AuthService\\Consumers\\UserRegisteredConsumer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAuwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T15:18:14.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\appsettings.json",
+              "RelativeDocumentMoniker": "Service3\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\appsettings.json",
+              "RelativeToolTip": "Service3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T11:51:47.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\appsettings.json",
+              "RelativeDocumentMoniker": "Service2\\appsettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\appsettings.json",
+              "RelativeToolTip": "Service2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-27T15:00:48.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251227153820_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Migrations\\20251227153820_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Service2\\Migrations\\20251227153820_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Migrations\\20251227153820_InitialCreate.cs",
+              "RelativeToolTip": "Service2\\Migrations\\20251227153820_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:38:20.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20251228134126_Init.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Migrations\\20251228134126_Init.cs",
+              "RelativeDocumentMoniker": "Service3\\Migrations\\20251228134126_Init.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\Migrations\\20251228134126_Init.cs",
+              "RelativeToolTip": "Service3\\Migrations\\20251228134126_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:41:27.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20251228133908_ca.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Migrations\\20251228133908_ca.cs",
+              "RelativeDocumentMoniker": "AuthService\\Migrations\\20251228133908_ca.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Migrations\\20251228133908_ca.cs",
+              "RelativeToolTip": "AuthService\\Migrations\\20251228133908_ca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:39:08.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Service2\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service2\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Service2\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T11:46:08.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TicketService.csproj",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\TicketService.csproj",
+              "RelativeDocumentMoniker": "Service3\\TicketService.csproj",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\Service3\\TicketService.csproj",
+              "RelativeToolTip": "Service3\\TicketService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-28T00:45:41.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthService.http",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\AuthService.http",
+              "RelativeDocumentMoniker": "AuthService\\AuthService.http",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\AuthService.http",
+              "RelativeToolTip": "AuthService\\AuthService.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-27T08:26:54.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20251227090953_Init.cs",
+              "DocumentMoniker": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Migrations\\20251227090953_Init.cs",
+              "RelativeDocumentMoniker": "AuthService\\Migrations\\20251227090953_Init.cs",
+              "ToolTip": "C:\\Users\\gruw0\\source\\repos\\Kursach\\AuthService\\Migrations\\20251227090953_Init.cs",
+              "RelativeToolTip": "AuthService\\Migrations\\20251227090953_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:09:53.445Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 967,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{28836128-fc2c-11d2-a433-00c04f72d18a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
